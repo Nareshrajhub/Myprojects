@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flight Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html">Dashboard</a>
+    <a href="flight.html">Flight</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Add Flight</h3>
+        <input type="number" id="aircraftId" placeholder="Aircraft ID">
+        <input type="number" id="pilotId" placeholder="Pilot ID">
+        <input type="text" id="departure" placeholder="Departure">
+        <input type="text" id="destination" placeholder="Destination">
+        <input type="datetime-local" id="departureTime">
+        <input type="datetime-local" id="arrivalTime">
+        <button onclick="addFlight()">Add Flight</button>
+    </div>
+
+    <div class="card">
+        <h3>Flight List</h3>
+        <button onclick="loadFlights()">Load Flights</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Aircraft</th>
+                    <th>Pilot</th>
+                    <th>From</th>
+                    <th>To</th>
+                </tr>
+            </thead>
+            <tbody id="flightTable"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="js/flight.js"></script>
+</body>
+</html>

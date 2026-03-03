@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pilot Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html">Dashboard</a>
+    <a href="pilot.html">Pilot</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Add Pilot</h3>
+        <input type="text" id="name" placeholder="Pilot Name">
+        <input type="text" id="license" placeholder="License Number">
+        <input type="number" id="experience" placeholder="Experience (Years)">
+        <button onclick="addPilot()">Add Pilot</button>
+    </div>
+
+    <div class="card">
+        <h3>Pilot List</h3>
+        <button onclick="loadPilots()">Load Pilots</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>License</th>
+                    <th>Experience</th>
+                </tr>
+            </thead>
+            <tbody id="pilotTable"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="js/pilot.js"></script>
+</body>
+</html>

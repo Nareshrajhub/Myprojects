@@ -1,0 +1,47 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maintenance</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html">Dashboard</a>
+    <a href="maintenance.html">Maintenance</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Add Maintenance</h3>
+        <input type="number" id="aircraftId" placeholder="Aircraft ID">
+        <input type="date" id="maintenanceDate">
+        <input type="text" id="description" placeholder="Description">
+        <input type="text" id="status" placeholder="Status">
+        <button onclick="addMaintenance()">Add</button>
+    </div>
+
+    <div class="card">
+        <h3>Maintenance List</h3>
+        <button onclick="loadMaintenance()">Load</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Aircraft</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="maintenanceTable"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="js/maintenance.js"></script>
+</body>
+</html>

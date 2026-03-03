@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aircraft Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html">Dashboard</a>
+    <a href="aircraft.html">Aircraft</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Add Aircraft</h3>
+        <input type="text" id="model" placeholder="Model">
+        <input type="number" id="capacity" placeholder="Capacity">
+        <input type="text" id="status" placeholder="Status">
+        <button onclick="addAircraft()">Add</button>
+    </div>
+
+    <div class="card">
+        <h3>Aircraft List</h3>
+        <button onclick="loadAircraft()">Load Aircraft</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Model</th>
+                    <th>Capacity</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="aircraftTable"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="js/aircraft.js"></script>
+</body>
+</html>

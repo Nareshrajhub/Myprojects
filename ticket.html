@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticket Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html">Dashboard</a>
+    <a href="ticket.html">Ticket</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Book Ticket</h3>
+        <input type="number" id="flightId" placeholder="Flight ID">
+        <input type="text" id="passengerName" placeholder="Passenger Name">
+        <input type="text" id="seatNumber" placeholder="Seat Number">
+        <input type="number" id="price" placeholder="Price">
+        <button onclick="addTicket()">Book</button>
+    </div>
+
+    <div class="card">
+        <h3>Ticket List</h3>
+        <button onclick="loadTickets()">Load</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Flight</th>
+                    <th>Passenger</th>
+                    <th>Seat</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody id="ticketTable"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="js/ticket.js"></script>
+</body>
+</html>
